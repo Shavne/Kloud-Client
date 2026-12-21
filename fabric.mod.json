@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "kloup",
+  "version": "${version}",
+  "name": "KLOUP",
+  "description": "Cliente KLOUP: base con login, menu y HUD.",
+  "environment": "client",
+  "entrypoints": { "client": ["kloup.Kloup"] },
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

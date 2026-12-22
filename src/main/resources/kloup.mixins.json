@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "kloup.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["CameraMixin", "ExplosionMixin", "GlowMixin", "MotionMixin", "MouseMixin", "ReachMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
